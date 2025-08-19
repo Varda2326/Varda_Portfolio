@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+        <!-- =====BOX ICONS===== -->
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+        <title>Portfolio website complete</title>
+    </head>
+    <body>
+        <!--===== HEADER =====-->
+        <header class="l-header">
+            <nav class="nav bd-grid">
+                <div>
+                    <a href="#" class="nav__logo">Marlon</a>
+                </div>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <main class="l-main">
+            <!--===== HOME =====-->
+            <section class="home bd-grid" id="home">
+                <div class="home__data">
+                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Varda</span><br> Data Science & AI enthusiast</h1>
+
+                    <a href="#" class="button">Contact</a>
+                </div>
+
+                <div class="home__social">
+                    <a href="https://www.linkedin.com/in/varda-nimbalkar/" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
+                    <a href="" class="home__social-icon"><i class='bx bxl-github' ></i></a>
+                </div>
+
+                <div class="home__img">
+                    <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <mask id="mask0" mask-type="alpha">
+                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
+                        </mask>
+                        <g mask="url(#mask0)">
+                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
+                            <image class="home__blob-img" x="50" y="60" href="assets/img/perfil.png"/>
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <!--===== ABOUT =====-->
+            <section class="about section " id="about">
+                <h2 class="section-title">About</h2>
+
+                <div class="about__container bd-grid">
+                    <div class="about__img">
+                        <img src="assets/img/about.jpg" alt="">
+                    </div>
+                    
+                    <div>
+                        <h2 class="about__subtitle">I'am Varda</h2>
+                        <p class="about__text">I’m a Data Science & Full Stack enthusiast with experience in Java, Python, and Machine Learning. I love building AI-powered apps, intelligent systems, and end-to-end web solutions.
+With strong foundations in DSA, OOP, and software engineering, I aim to apply my skills to create impactful, real-world projects.</p>           
+                    </div>                                   
+                </div>
+            </section>
+
+            <!--===== SKILLS =====-->
+<section class="skills section" id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills__container bd-grid">          
+        <div>
+            <h2 class="skills__subtitle">Professional Skills</h2>
+            <p class="skills__text">
+                Skilled in full-stack development, machine learning, and data science with strong problem-solving abilities. 
+                Experienced in building scalable web apps, AI-powered systems, and visual analytics dashboards.
+            </p>
+
+            <!-- Python -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxl-python skills__icon'></i>
+                    <span class="skills__name">Python</span>
+                </div>
+                <div class="skills__bar skills__python"></div>
+                <div><span class="skills__percentage">85%</span></div>
+            </div>
+
+            <!-- Java -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxl-java skills__icon'></i>
+                    <span class="skills__name">Java</span>
+                </div>
+                <div class="skills__bar skills__java"></div>
+                <div><span class="skills__percentage">75%</span></div>
+            </div>
+
+            <!-- Machine Learning -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bx-brain skills__icon'></i>
+                    <span class="skills__name">Machine Learning (Scikit-learn, TensorFlow)</span>
+                </div>
+                <div class="skills__bar skills__ml"></div>
+                <div><span class="skills__percentage">75%</span></div>
+            </div>
+
+            <!-- Web Development -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxl-html5 skills__icon'></i>
+                    <span class="skills__name">Web Development (HTML, CSS, JS, Flask, Spring Boot)</span>
+                </div>
+                <div class="skills__bar skills__web"></div>
+                <div><span class="skills__percentage">80%</span></div>
+            </div>
+
+            <!-- Databases -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-data skills__icon'></i>
+                    <span class="skills__name">Databases (MySQL, SQL)</span>
+                </div>
+                <div class="skills__bar skills__db"></div>
+                <div><span class="skills__percentage">80%</span></div>
+            </div>
+
+            <!-- Data Visualization -->
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-bar-chart-alt-2 skills__icon'></i>
+                    <span class="skills__name">Data Visualization (Power BI, Tableau)</span>
+                </div>
+                <div class="skills__bar skills__viz"></div>
+                <div><span class="skills__percentage">75%</span></div>
+            </div>
+
+        </div>
+        
+        <div>              
+           
+        </div>
+    </div>
+</section>
+
+            <!--===== WORK / PROJECTS =====-->
+<section class="work section" id="work">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="work__container bd-grid">
+
+        <!-- Project 1 -->
+        <div class="work__card">
+            <img src="assets/img/visa_project.jpg" alt="Visa Success Prediction" class="work__img">
+            <h3 class="work__title">Visa Success Prediction (ML Web App)</h3>
+            <p class="work__description">
+                Flask-based ML app using Random Forest & Logistic Regression to predict visa approval 
+                with 85%+ accuracy. Includes data preprocessing and feature selection.
+            </p>
+            <a href="https://github.com/Varda2326/Visa-Sucess-Prediction..git" class="button" target="_blank">View Project</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="work__card">
+            <img src="assets/img/workout_project.jpg" alt="Workout Recommendation System" class="work__img">
+            <h3 class="work__title">Workout Recommendation System</h3>
+            <p class="work__description">
+                AI-powered fitness app using TF-IDF & cosine similarity for workout suggestions, 
+                MySQL for user data, OpenCV for form detection, and an NLP chatbot for gym queries.
+            </p>
+            <a href="https://github.com/Varda2326/Gym_Bot_Recommender.git" class="button" target="_blank">View Project</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="work__card">
+            <img src="assets/img/human_detection.jpg" alt="Smart Human Detection System" class="work__img">
+            <h3 class="work__title">Smart Human Detection & Alert System</h3>
+            <p class="work__description">
+                Real-time surveillance tool using Haar Cascade, HOG+SVM, and optional YOLO. 
+                Features Tkinter GUI, multithreading, and visual/audio alerts via Pygame.
+            </p>
+            <a href="https://github.com/Varda2326/Smart-Human-Detection-And-Alert-System.git" class="button" target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+
+            <!--===== CONTACT =====-->
+            <section class="contact section" id="contact">
+                <h2 class="section-title">Contact</h2>
+
+                <div class="contact__container bd-grid">
+                    <form action="" class="contact__form">
+                        <input type="text" placeholder="Name" class="contact__input">
+                        <input type="mail" placeholder="Email" class="contact__input">
+                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
+                        <input type="button" value="Enviar" class="contact__button button">
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!--===== FOOTER =====-->
+        <footer class="footer">
+            <p class="footer__title">Marlon</p>
+            <div class="footer__social">
+                <a href="#" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
+                <a href="#" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
+                <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
+            </div>
+            <p class="footer__copy">&#169; Bedimcode. All rigths reserved</p>
+        </footer>
+
+
+        <!--===== SCROLL REVEAL =====-->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!--===== MAIN JS =====-->
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
